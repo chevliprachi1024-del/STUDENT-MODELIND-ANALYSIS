@@ -1,0 +1,301 @@
+﻿Student_ID,Gender,Study_Hours_Per_Week,Attendance_Percentage,Previous_Exam_Score,Sleep_Hours_Per_Day,Parental_Education,Extracurricular_Activities,Internet_Access,Study_Method,Travel_Time_Minutes,Part_Time_Job,Final_Exam_Score
+STU1000,Male,15.3,81.2,49.9,8.9,High School,Yes,Yes,Tutoring,36,Yes,93.8
+STU1001,Female,11.1,,53.5,7.4,Masters,Yes,No,Tutoring,21,No,80.5
+STU1002,Female,27.9,74.2,64.5,6.5,Masters,No,Yes,Online Courses,18,No,100
+STU1003,Female,18.8,82.6,68.5,8.1,,No,Yes,Tutoring,31,Yes,97.2
+STU1004,Male,2.8,71.7,88.3,8.3,Masters,Yes,Yes,Tutoring,10,No,94.7
+STU1005,Male,16.1,77.4,50,5.2,High School,Yes,Yes,Self-Study,10,Yes,83.5
+STU1006,Male,11,94.1,79.8,7.6,Masters,Yes,Yes,Self-Study,42,No,100
+STU1007,Female,20.1,75.1,61.8,7.7,Bachelors,Yes,Yes,Tutoring,9,No,100
+STU1008,Female,10.2,92,64.3,6.4,Masters,No,Yes,Online Courses,42,No,92.9
+STU1009,Female,14.3,68.4,75.1,8.6,Masters,No,Yes,Group Study,38,No,97.2
+STU1010,Male,18,88.4,48.2,6.6,Masters,No,No,Online Courses,5,Yes,96.1
+STU1011,Female,20.2,99.3,70.7,7,Bachelors,No,No,Group Study,18,Yes,92.2
+STU1012,Female,7.8,52.3,,6.6,High School,Yes,Yes,Online Courses,51,No,71.2
+STU1013,Male,13,72.4,72.4,6.8,Bachelors,No,Yes,Self-Study,12,No,95.6
+STU1014,Male,12.2,88.9,69.3,5.4,PhD,No,Yes,Tutoring,22,No,93.9
+STU1015,Male,11.1,79.6,100,4.9,PhD,No,Yes,Tutoring,38,No,87.9
+STU1016,Male,25.6,,55.4,8.9,High School,No,Yes,Self-Study,44,No,100
+STU1017,Female,17.4,74.8,57,5.7,High School,Yes,Yes,Group Study,25,No,100
+STU1018,Male,7.4,83,55.7,5.5,High School,No,Yes,Group Study,19,No,83.4
+STU1019,Male,20.5,80.1,56.7,4,Masters,Yes,Yes,Group Study,56,No,99.2
+STU1020,Female,27.7,96,55.4,6,Masters,No,Yes,Self-Study,61,No,100
+STU1021,Male,21.2,85.1,82.8,5.1,High School,Yes,No,Group Study,48,Yes,97.9
+STU1022,Male,5.9,86.1,86.3,8.9,Bachelors,Yes,No,Self-Study,32,No,78.1
+STU1023,Male,12.1,77.1,56.4,8.1,Masters,No,Yes,Online Courses,15,No,84.2
+STU1024,Male,22.6,76.1,52.5,5.9,Masters,Yes,Yes,Online Courses,15,No,100
+STU1025,Female,10.8,76.8,72.1,9.7,Bachelors,No,No,Self-Study,39,Yes,83.7
+STU1026,Male,17.7,86.7,56.7,8.1,Bachelors,Yes,Yes,Tutoring,38,No,98.8
+STU1027,Male,19.6,76.9,,6.4,Bachelors,No,Yes,Online Courses,55,No,98.6
+STU1028,Female,9.4,85.5,68,3.6,,No,Yes,Group Study,42,No,91.2
+STU1029,Male,14.6,100,42.3,9.8,Bachelors,No,Yes,Self-Study,5,Yes,100
+STU1030,Female,1,92.5,88.2,5,Bachelors,Yes,Yes,Group Study,49,Yes,90.4
+STU1031,Male,8.9,78.1,91.9,4.7,Masters,Yes,No,Group Study,12,No,89.4
+STU1032,Male,13.5,96.4,55.8,8.1,Bachelors,Yes,No,Tutoring,23,No,96.6
+STU1033,Female,7.5,77.1,59.2,10,Masters,Yes,Yes,Group Study,35,No,77.5
+STU1034,Female,24.8,57.5,69.3,8.6,High School,No,Yes,Tutoring,66,No,100
+STU1035,Female,6.4,69.9,70,7.5,Bachelors,No,No,Online Courses,86,Yes,64.8
+STU1036,Male,12.4,59.6,74.9,7.6,High School,No,Yes,Self-Study,41,No,84.7
+STU1037,Male,15.8,77.8,95.2,7.9,High School,No,No,Group Study,27,Yes,88.1
+STU1038,Female,23.6,82.2,62.3,7.8,Masters,No,Yes,Self-Study,40,No,100
+STU1039,Male,6.4,100,53,7.2,PhD,No,Yes,Group Study,46,No,80.2
+STU1040,Male,22,85.9,44.3,6.9,High School,Yes,Yes,Self-Study,24,No,96.2
+STU1041,Male,15.1,79.4,54,6.7,Bachelors,No,Yes,Group Study,62,No,85.8
+STU1042,Male,9.1,92,64.5,5.8,Masters,No,Yes,Group Study,34,No,84.7
+STU1043,Female,17.8,55.5,91.9,6.4,High School,No,Yes,Group Study,39,No,98.6
+STU1044,Male,16.2,84.8,57.2,4.6,Bachelors,Yes,Yes,Group Study,42,Yes,83.9
+STU1045,Female,11.4,91.3,68.4,6.7,Masters,Yes,Yes,Group Study,38,No,96.5
+STU1046,Male,15.4,64.3,64.8,5.5,Bachelors,No,Yes,Group Study,45,No,94.6
+STU1047,Female,12.7,95.7,82.8,5.4,High School,No,No,Group Study,19,Yes,86.3
+STU1048,Female,15.7,86.1,100,7,Bachelors,No,No,Group Study,20,No,99
+STU1049,Male,19,77,57,8.6,Masters,Yes,Yes,Group Study,10,No,100
+STU1050,Female,24.5,89.6,57.7,8,Bachelors,No,Yes,Self-Study,38,No,100
+STU1051,Female,7.6,100,80.7,4.8,High School,Yes,Yes,Tutoring,44,No,88.6
+STU1052,Female,27.8,84.2,75.2,5.5,Masters,Yes,Yes,Group Study,38,No,100
+STU1053,Female,3.3,85,92.7,8,High School,Yes,No,Tutoring,60,Yes,80.4
+STU1054,Female,14.1,76.5,73.8,5.5,Masters,No,Yes,Group Study,30,Yes,84
+STU1055,Female,18.5,71.8,59.6,6.5,High School,No,Yes,Group Study,42,No,95.2
+STU1056,Male,16.7,92,73.9,7.5,PhD,Yes,No,Self-Study,10,No,100
+STU1057,Male,11.3,71.7,81.6,5.5,,No,Yes,Online Courses,23,Yes,83.3
+STU1058,Male,13.8,82.9,77.3,6.9,High School,Yes,Yes,Online Courses,43,No,88.8
+STU1059,Male,12,76.3,72.6,5.1,High School,No,No,Self-Study,45,No,76.6
+STU1060,Male,11.5,87.7,81,6,High School,No,Yes,Tutoring,25,No,93.4
+STU1061,Male,20.1,86,82.5,7.2,Masters,No,No,Online Courses,29,Yes,100
+STU1062,Female,17.1,94.5,85.7,4.7,PhD,Yes,Yes,Self-Study,5,No,100
+STU1063,Male,10.8,75.9,74.7,7.4,Bachelors,No,Yes,Self-Study,24,No,91.6
+STU1064,Male,20.4,78.8,62.5,6.8,Bachelors,No,Yes,Online Courses,46,No,87.4
+STU1065,Female,16.8,,67.2,7.5,Masters,Yes,No,Tutoring,40,No,92.7
+STU1066,Male,19.9,76.7,83.1,7.1,Masters,No,Yes,Self-Study,39,No,100
+STU1067,Female,18.8,86.5,52.7,8.6,Bachelors,Yes,Yes,Group Study,31,No,96.3
+STU1068,Male,10,91.1,70.5,7,Bachelors,No,Yes,Tutoring,30,Yes,81.5
+STU1069,Female,11.6,70.9,59.1,6.2,Bachelors,Yes,Yes,Tutoring,18,No,81.7
+STU1070,Female,19.5,92.4,65.4,7,Bachelors,No,Yes,Online Courses,43,No,100
+STU1071,Male,18.7,98.3,84.2,7.5,High School,No,Yes,Online Courses,38,No,100
+STU1072,Male,14.9,87,67.9,6.9,,Yes,Yes,Group Study,39,Yes,81
+STU1073,Female,15.7,100,,6.9,Bachelors,Yes,Yes,Self-Study,21,Yes,86.8
+STU1074,Female,22.7,72.7,44.6,5.9,Masters,Yes,Yes,Online Courses,5,No,98.3
+STU1075,Female,11.5,67.1,76.2,5.9,High School,No,Yes,Online Courses,50,No,84.9
+STU1076,Female,18.3,60.7,74.7,5,Bachelors,Yes,Yes,Tutoring,21,No,79.2
+STU1077,Male,13.8,100,97.4,9.1,,No,No,Online Courses,14,No,100
+STU1078,Male,13.7,89.9,60.4,5.2,Bachelors,Yes,Yes,Online Courses,42,No,89.4
+STU1079,Male,21.6,81.3,68.3,5.9,High School,Yes,No,Online Courses,23,No,100
+STU1080,Female,20,85.4,68.7,5.9,Bachelors,No,Yes,Online Courses,49,No,99.3
+STU1081,Female,19.9,68.5,88.7,8,Bachelors,Yes,Yes,Tutoring,41,No,100
+STU1082,Male,22.8,100,63.6,6.4,Bachelors,No,Yes,Group Study,42,No,100
+STU1083,Male,15.1,83.6,69.2,8.4,Bachelors,No,Yes,Group Study,5,Yes,82.4
+STU1084,Male,19.1,,74.1,5.9,Bachelors,No,Yes,Self-Study,52,No,100
+STU1085,Male,13.1,90.7,67.8,7.2,Masters,No,Yes,Online Courses,35,No,97.5
+STU1086,Female,16.9,87.8,58.3,5.7,High School,No,Yes,Tutoring,23,Yes,92.8
+STU1087,Female,14.2,84.7,67.9,9.6,Masters,Yes,Yes,Self-Study,33,Yes,100
+STU1088,Female,15.6,,81.1,5.3,Bachelors,Yes,Yes,Self-Study,5,No,84.9
+STU1089,Male,18.6,87.7,49.6,7.2,High School,Yes,Yes,Group Study,37,Yes,100
+STU1090,Male,10.1,100,67,7.6,High School,No,Yes,Tutoring,11,Yes,85.6
+STU1091,Female,27.6,98.1,54.5,7.3,High School,Yes,Yes,Tutoring,6,No,100
+STU1092,Female,9,100,82.9,6.6,Masters,No,Yes,Tutoring,5,No,96.5
+STU1093,Female,7.7,75.9,42.2,6.6,Masters,No,Yes,Group Study,50,No,73.5
+STU1094,Female,21.9,70.1,56.6,6.9,Masters,No,Yes,Group Study,19,Yes,95.1
+STU1095,Male,19.7,80.5,70.7,6.6,Bachelors,No,Yes,Group Study,58,Yes,99.7
+STU1096,Female,18.7,82.7,88.5,8.1,Bachelors,Yes,Yes,Group Study,20,No,100
+STU1097,Male,18.8,95.1,64,9.7,High School,No,Yes,Group Study,5,No,100
+STU1098,Male,14.9,61.7,56.7,6.1,High School,No,Yes,Online Courses,10,No,80.4
+STU1099,Male,9.6,100,93.2,5,Bachelors,Yes,Yes,Online Courses,52,No,89.8
+STU1100,Male,15.5,80.1,43.3,6.7,High School,Yes,Yes,Tutoring,27,No,84.9
+STU1101,Female,10.9,76.9,32,,High School,No,Yes,Self-Study,20,Yes,83.2
+STU1102,Male,20.9,69.9,71.6,5.8,Bachelors,No,Yes,Tutoring,33,No,96.7
+STU1103,Male,14.1,62.1,57.5,8.9,Masters,No,No,Self-Study,39,Yes,86
+STU1104,Female,10,91.9,49.7,9,PhD,No,Yes,Group Study,50,No,85.2
+STU1105,Male,13.1,82.9,75.6,6.1,PhD,No,No,Self-Study,56,No,97.4
+STU1106,Male,17.5,66.5,68.7,7.5,Bachelors,No,Yes,Tutoring,24,No,99.3
+STU1107,Female,11.6,66.5,56.5,8.9,Bachelors,Yes,Yes,Tutoring,6,Yes,95.4
+STU1108,Male,10.1,78,45.8,6.3,Bachelors,Yes,Yes,Self-Study,23,Yes,77.9
+STU1109,Male,16.5,100,78.1,6.5,Masters,Yes,Yes,Online Courses,35,No,100
+STU1110,Male,16.5,78.9,74.8,6,High School,No,Yes,Group Study,13,Yes,92
+STU1111,Male,12,64,63.5,5.5,,No,Yes,Group Study,13,No,90.7
+STU1112,Female,12.2,79.1,92.7,6,Masters,No,Yes,Tutoring,36,Yes,89.1
+STU1113,Female,16.4,78.7,48.9,5.2,Bachelors,Yes,Yes,Online Courses,29,No,95.7
+STU1114,Female,6.3,49.6,42.1,6.8,Bachelors,No,Yes,Self-Study,31,No,64.2
+STU1115,Female,6.6,81.3,54.6,5.8,Bachelors,No,Yes,Group Study,16,No,77
+STU1116,Female,10.7,79.2,64.3,7.1,High School,No,Yes,Online Courses,26,No,84.2
+STU1117,Male,13.7,90.4,68.7,4.8,Bachelors,No,Yes,Group Study,13,Yes,92
+STU1118,Female,16.9,100,61.4,7.2,High School,Yes,Yes,Online Courses,46,Yes,95.9
+STU1119,Female,23.9,95.5,70.3,7.9,High School,No,No,Online Courses,49,No,100
+STU1120,Female,20.1,78.8,46.2,4.2,High School,Yes,Yes,Tutoring,5,No,100
+STU1121,Female,14,68.7,86.7,7.3,Masters,Yes,No,Group Study,13,No,100
+STU1122,Male,14.9,100,63.8,8.4,High School,No,Yes,Self-Study,5,Yes,100
+STU1123,Male,9,82.7,81.8,5.2,Bachelors,No,Yes,Tutoring,18,Yes,81.8
+STU1124,Male,14.9,82.2,70.1,9,High School,No,Yes,Tutoring,28,Yes,86.1
+STU1125,Male,13.3,81.7,71.9,7.3,PhD,No,Yes,Self-Study,5,No,100
+STU1126,Female,16.9,84.4,73.5,5.9,High School,No,No,Tutoring,13,Yes,96.4
+STU1127,Female,10,80.3,71.7,6.7,,No,Yes,Online Courses,12,No,96.6
+STU1128,Male,18.1,75.1,74.6,7.5,Masters,No,Yes,Online Courses,34,Yes,95
+STU1129,Male,24.2,75.4,84.9,6.9,Masters,Yes,Yes,Group Study,31,No,100
+STU1130,Male,14.3,81.6,67.9,7.5,High School,Yes,Yes,Group Study,17,No,83.7
+STU1131,Male,17.4,75.5,75.6,5.6,Masters,Yes,No,Self-Study,33,No,96.5
+STU1132,Male,19.1,73.4,63.7,7,,No,Yes,Group Study,20,No,100
+STU1133,Male,12.6,83.3,86.6,5,Bachelors,Yes,Yes,Online Courses,25,No,93.2
+STU1134,Female,16.3,78.9,54.9,6.7,High School,Yes,Yes,Self-Study,60,No,93.9
+STU1135,Male,15.1,100,92,5.6,High School,Yes,Yes,Self-Study,54,No,100
+STU1136,Male,15.6,50.2,64.4,5.8,Masters,No,Yes,Group Study,7,No,89.4
+STU1137,Female,10.4,95.1,43.5,8.4,Bachelors,Yes,Yes,Online Courses,45,No,81.2
+STU1138,Male,15.1,97,66.9,8.2,Bachelors,No,Yes,Self-Study,45,Yes,97
+STU1139,Female,18,57.1,54.8,,Masters,Yes,Yes,Online Courses,9,No,76.6
+STU1140,Female,23.7,77.9,,5.4,Masters,No,Yes,Online Courses,45,Yes,100
+STU1141,Male,20.8,77.5,55.2,6.4,High School,Yes,Yes,Online Courses,58,Yes,83.7
+STU1142,Male,27.9,65.1,58.3,8.4,Bachelors,Yes,Yes,Group Study,10,No,100
+STU1143,Male,10.4,72.7,36.7,7,High School,No,Yes,Tutoring,13,No,79.5
+STU1144,Male,20.2,68.7,58.2,9.8,Masters,Yes,Yes,Tutoring,48,No,100
+STU1145,Male,16.1,100,28.6,,,Yes,Yes,Self-Study,35,No,100
+STU1146,Female,28.1,93.2,41.2,7,PhD,Yes,Yes,Online Courses,40,No,100
+STU1147,Male,10.2,97.3,76.4,6.4,High School,Yes,Yes,Group Study,36,No,100
+STU1148,Male,10,90.7,76.8,,High School,Yes,Yes,Online Courses,37,Yes,92.9
+STU1149,Male,11.4,,71.4,6.6,,Yes,Yes,Online Courses,6,Yes,81.3
+STU1150,Female,2.3,75.7,50.5,7.7,High School,No,Yes,Group Study,49,No,72.7
+STU1151,Male,11.8,87.9,64.3,8,High School,No,Yes,Tutoring,51,Yes,78.1
+STU1152,Male,10.4,67.3,64.9,5.8,Masters,No,Yes,Online Courses,26,Yes,75.6
+STU1153,Male,15.9,90.6,47.6,5.1,High School,Yes,Yes,Online Courses,29,No,86.7
+STU1154,Female,17.1,79.1,87.6,4.4,High School,No,Yes,Tutoring,5,No,94
+STU1155,Male,26.3,77.5,78.2,7.5,Masters,Yes,Yes,Group Study,39,No,100
+STU1156,Female,20.7,90.5,61.7,5.4,Bachelors,Yes,Yes,Self-Study,40,No,100
+STU1157,Female,11.5,87.3,65.4,4,Masters,No,Yes,Tutoring,29,No,87.3
+STU1158,Male,9.6,77.7,68.1,7.3,High School,Yes,Yes,Self-Study,50,Yes,82.8
+STU1159,Female,18,95.9,34.4,10,Bachelors,Yes,Yes,Self-Study,24,Yes,94
+STU1160,Male,7.1,69,61.3,6.8,High School,No,Yes,Tutoring,40,No,62.6
+STU1161,Female,26,89.4,54.8,,High School,No,Yes,Online Courses,12,No,100
+STU1162,Female,22.1,89.1,,6.9,Masters,No,Yes,Self-Study,30,No,93.6
+STU1163,Female,12.2,78.3,60.8,6.7,High School,No,Yes,Self-Study,27,Yes,80.9
+STU1164,Male,4.7,85.9,92,8,Bachelors,No,Yes,Group Study,34,No,78.6
+STU1165,Female,23.1,67,74.6,6.4,Bachelors,Yes,Yes,Online Courses,23,No,100
+STU1166,Male,14.3,93.1,56.4,7.1,High School,Yes,Yes,Self-Study,28,No,98.5
+STU1167,Male,22.4,,73.6,7.2,Masters,Yes,Yes,Group Study,45,No,100
+STU1168,Male,5.4,75.7,86,,High School,Yes,Yes,Online Courses,22,No,88.3
+STU1169,Female,11.4,94.6,78.9,8.1,Bachelors,Yes,Yes,Tutoring,5,No,94.5
+STU1170,Female,15,73.5,65.9,6.6,PhD,No,Yes,Tutoring,61,No,96.4
+STU1171,Male,15.3,65.1,55.3,5.8,Bachelors,No,No,Group Study,55,No,84.1
+STU1172,Male,12.3,63.3,75.5,7.5,PhD,No,Yes,Tutoring,7,No,93.2
+STU1173,Male,18.7,89.3,70.9,5.6,High School,Yes,No,Self-Study,42,No,100
+STU1174,Female,8.6,66.6,78.4,6.8,Bachelors,No,Yes,Online Courses,21,No,87.6
+STU1175,Male,14.1,100,74.5,6.8,High School,No,No,Self-Study,35,No,96.3
+STU1176,Female,15.7,57,80.7,8.2,Masters,No,Yes,Self-Study,35,Yes,82.2
+STU1177,Male,18.1,100,57,7.4,PhD,Yes,Yes,Tutoring,26,No,100
+STU1178,Female,19.3,84.5,84.8,6.8,High School,No,Yes,Self-Study,16,No,100
+STU1179,Male,8.3,,68,7.9,Bachelors,Yes,Yes,Tutoring,18,No,88
+STU1180,Male,5.8,75.5,96.1,8.6,High School,Yes,Yes,Online Courses,14,No,80.3
+STU1181,Male,22.7,86.8,54.7,7.5,,Yes,Yes,Online Courses,15,No,100
+STU1182,Female,17,81.5,91,6.8,Bachelors,No,Yes,Self-Study,29,Yes,100
+STU1183,Female,10.5,95.2,68,5.1,PhD,No,Yes,Group Study,17,No,96.5
+STU1184,Male,24.3,83.4,55.2,,Bachelors,Yes,Yes,Tutoring,42,No,100
+STU1185,Female,15.7,83.8,57.7,6.4,High School,Yes,Yes,Tutoring,57,No,89.7
+STU1186,Female,22.1,77.6,60.2,6,High School,No,No,Self-Study,20,No,91.1
+STU1187,Female,15.4,81.3,71.4,6.6,High School,Yes,Yes,Tutoring,34,No,94.8
+STU1188,Female,27.4,85.7,,6.9,High School,Yes,No,Tutoring,39,No,100
+STU1189,Male,25.5,61.5,56.4,7.5,High School,Yes,Yes,Group Study,38,Yes,91.1
+STU1190,Male,13.5,65.8,64.6,6.7,Masters,No,Yes,Group Study,31,No,90.6
+STU1191,Female,20.8,90.9,97.1,7.4,Bachelors,Yes,Yes,Self-Study,43,No,100
+STU1192,Female,18.9,84.1,90.9,6.9,Bachelors,Yes,Yes,Group Study,39,No,97.2
+STU1193,Female,23.2,79.8,71.5,4.2,High School,Yes,Yes,Self-Study,8,No,99.3
+STU1194,Male,9.2,82.2,65.6,5.6,Masters,No,Yes,Online Courses,46,No,82.5
+STU1195,Male,19.1,86.2,66.8,6.6,Masters,No,Yes,Self-Study,46,Yes,100
+STU1196,Female,21.4,75.5,74.2,5.2,High School,No,No,Online Courses,16,No,100
+STU1197,Female,4.4,,49.7,7.6,Masters,Yes,Yes,Self-Study,31,No,67.7
+STU1198,Female,7.9,84.4,61.1,8.8,Bachelors,No,Yes,Tutoring,42,No,87.1
+STU1199,Female,2.8,70.3,40,8.4,High School,Yes,Yes,Group Study,26,No,56.9
+STU1200,Female,13.4,86.9,71,6.5,Bachelors,No,Yes,Online Courses,49,Yes,96.5
+STU1201,Male,19.3,61.6,74.7,8.7,Bachelors,No,Yes,Self-Study,73,Yes,91.7
+STU1202,Male,24,94.3,57.8,7,High School,No,Yes,Group Study,16,No,100
+STU1203,Female,15.4,87.7,88.6,6.4,PhD,No,Yes,Self-Study,5,No,100
+STU1204,Female,24.8,85.1,46.6,6,Masters,No,Yes,Group Study,35,Yes,95.4
+STU1205,Male,6.7,93.8,43,6.4,Bachelors,Yes,Yes,Group Study,43,No,71.3
+STU1206,Male,4.8,100,68.4,6.3,Bachelors,No,Yes,Self-Study,26,No,79.9
+STU1207,Female,14.7,94.2,,,,Yes,No,Online Courses,56,No,100
+STU1208,Male,17.3,59.9,90.3,7,Bachelors,No,Yes,Online Courses,6,No,89.5
+STU1209,Male,14.8,66.6,58.1,6.8,Bachelors,Yes,Yes,Tutoring,42,Yes,68.9
+STU1210,Female,2.6,74.5,81.2,7.4,High School,Yes,Yes,Group Study,19,Yes,70.9
+STU1211,Female,14.5,82.3,64.4,8.3,Bachelors,Yes,No,Tutoring,61,No,96.6
+STU1212,Female,7.2,88.2,62.4,8,Masters,Yes,Yes,Tutoring,66,No,93.8
+STU1213,Male,19,73.3,78.3,4.9,Bachelors,No,Yes,Self-Study,16,No,96.5
+STU1214,Female,17.2,84.2,74.8,3.5,High School,No,Yes,Self-Study,20,No,91.5
+STU1215,Male,9.4,72.9,41.4,8,Masters,Yes,Yes,Self-Study,45,No,88.3
+STU1216,Male,11.9,74.7,87.1,5,High School,Yes,Yes,Group Study,23,No,78.5
+STU1217,Female,8.6,65.1,85.7,6.5,High School,No,Yes,Self-Study,29,No,78.6
+STU1218,Female,14.6,70.9,55.6,5.3,High School,Yes,Yes,Self-Study,30,No,86.2
+STU1219,Female,20.7,65.8,,4.5,High School,No,Yes,Group Study,5,No,97.7
+STU1220,Female,9.1,70.3,72.4,7.5,Masters,No,Yes,Group Study,30,Yes,79.9
+STU1221,Female,18,94.6,68.9,7.8,Bachelors,No,Yes,Online Courses,18,No,100
+STU1222,Male,11.8,70.6,56.7,6.1,High School,No,Yes,Self-Study,21,Yes,62.2
+STU1223,Male,10.2,100,54.9,3.4,Masters,Yes,Yes,Self-Study,56,No,84.1
+STU1224,Male,14.4,87.9,64.6,6.1,Masters,No,No,Self-Study,7,No,97.2
+STU1225,Male,8.8,,82.6,7.3,Masters,Yes,Yes,Online Courses,45,No,87.2
+STU1226,Female,11.7,71.7,73.2,4.9,High School,Yes,Yes,Self-Study,25,No,85.3
+STU1227,Male,7.8,90.4,59.4,7,Bachelors,No,Yes,Online Courses,25,Yes,83.6
+STU1228,Female,26.8,75.1,76.6,6.8,PhD,Yes,Yes,Tutoring,44,Yes,100
+STU1229,Female,15.2,83.5,22.3,7.6,Masters,No,Yes,Online Courses,36,No,87.5
+STU1230,Female,10.8,100,82.2,7,,No,Yes,Tutoring,40,Yes,84.6
+STU1231,Male,16.3,80.8,38.9,5.5,High School,No,Yes,Self-Study,47,No,82.5
+STU1232,Female,14.3,95.8,59.6,8.4,Bachelors,No,Yes,Tutoring,24,No,100
+STU1233,Male,13.7,73.6,48.2,,Masters,Yes,Yes,Online Courses,19,No,90.3
+STU1234,Male,18.7,81.6,45.6,6.8,Bachelors,Yes,Yes,Group Study,10,No,93.8
+STU1235,Female,19.5,100,82.4,5.6,Bachelors,No,Yes,Tutoring,15,Yes,100
+STU1236,Male,11.8,74.5,58,6.2,,Yes,Yes,Tutoring,83,No,85.4
+STU1237,Male,11.5,100,70.2,,Bachelors,No,Yes,Self-Study,52,No,80.2
+STU1238,Female,13.3,90.5,64.3,6.6,Masters,No,Yes,Online Courses,6,Yes,100
+STU1239,Male,1.2,75.3,72.2,9,Bachelors,No,Yes,Tutoring,6,No,73.6
+STU1240,Female,5.9,89.6,66.2,5,Masters,Yes,Yes,Tutoring,39,No,86.3
+STU1241,Female,23.2,93.7,45.8,4.7,PhD,Yes,Yes,Tutoring,40,No,100
+STU1242,Female,24.9,89.5,79.9,8.7,High School,Yes,Yes,Tutoring,40,No,100
+STU1243,Male,13.5,,57.6,6.5,Bachelors,Yes,Yes,Group Study,25,Yes,78.9
+STU1244,Male,18.5,73.3,41.7,5.9,High School,No,No,Online Courses,28,No,83.3
+STU1245,Female,16.9,79,58.6,8.2,Masters,Yes,Yes,Self-Study,36,No,94.8
+STU1246,Male,33.5,81.1,87.5,6,Bachelors,Yes,Yes,Self-Study,32,No,100
+STU1247,Female,21.7,89.4,,9.2,Bachelors,Yes,Yes,Group Study,5,No,100
+STU1248,Female,14.2,84.1,59.8,7.7,Masters,No,Yes,Online Courses,26,No,91.6
+STU1249,Female,9.3,66,59.8,6.2,Bachelors,No,Yes,Tutoring,15,Yes,77.3
+STU1250,Male,5.4,86.6,60.2,9.6,Masters,Yes,Yes,Group Study,33,No,78.7
+STU1251,Male,16.2,89.3,96.2,6,Bachelors,Yes,No,Online Courses,84,Yes,97
+STU1252,Female,10.5,88.7,70.7,7.8,High School,Yes,Yes,Tutoring,37,No,91.8
+STU1253,Male,6.5,95,71.5,7.2,Bachelors,Yes,Yes,Group Study,24,No,86.5
+STU1254,Male,11.1,92,80.5,8.5,Masters,No,Yes,Online Courses,47,No,97
+STU1255,Female,8.5,87.5,68.6,8.8,High School,No,Yes,Self-Study,39,No,81.8
+STU1256,Female,25.1,81.2,61.1,6.8,Masters,Yes,Yes,Self-Study,38,Yes,99.8
+STU1257,Female,20.3,62.1,62.1,5.8,Masters,Yes,Yes,Online Courses,41,No,100
+STU1258,Female,15,87.2,63.9,7.4,High School,No,Yes,Self-Study,67,Yes,98.6
+STU1259,Male,23.9,,64.4,5.9,PhD,No,Yes,Online Courses,10,Yes,100
+STU1260,Female,15.5,85.3,75.9,9.4,High School,No,Yes,Tutoring,39,Yes,96
+STU1261,Female,9.8,66.7,65.8,7,High School,Yes,Yes,Online Courses,13,No,85.7
+STU1262,Male,24.1,69,76,6.3,,No,Yes,Tutoring,40,Yes,92.4
+STU1263,Male,18.2,94.6,63.8,7,Masters,Yes,Yes,Group Study,13,Yes,100
+STU1264,Female,8.8,81.5,66.2,5,Bachelors,No,Yes,Online Courses,22,Yes,80.8
+STU1265,Female,13.9,90.2,35,5.5,High School,No,Yes,Group Study,25,Yes,89.4
+STU1266,Female,9.7,82.3,78.7,8.4,Bachelors,Yes,Yes,Self-Study,48,No,87.7
+STU1267,Female,6.7,82.4,70.2,5.9,Bachelors,Yes,No,Tutoring,47,No,91.5
+STU1268,Male,20.6,93.3,80,5.4,High School,Yes,Yes,Online Courses,8,No,100
+STU1269,Male,26.5,75.8,21.6,7.5,Masters,Yes,Yes,Group Study,31,No,100
+STU1270,Female,6.6,,96.3,8.3,Masters,Yes,No,Tutoring,17,Yes,91.5
+STU1271,Female,18.4,,62.9,7.7,Bachelors,Yes,Yes,Tutoring,7,No,99.4
+STU1272,Female,11.1,76.8,81.6,8.1,PhD,No,Yes,Self-Study,26,No,100
+STU1273,Female,12.1,78.3,49.4,5.8,Bachelors,No,Yes,Self-Study,24,No,84.3
+STU1274,Male,11.4,84.7,74.2,5,,Yes,Yes,Tutoring,74,Yes,77.7
+STU1275,Male,9.8,76.3,49.2,8.8,Bachelors,No,Yes,Tutoring,38,Yes,72.3
+STU1276,Female,15.3,97.1,55.6,6.4,Bachelors,Yes,Yes,Online Courses,5,Yes,94.5
+STU1277,Female,10,71.3,93.7,6.5,High School,No,Yes,Tutoring,20,No,89.1
+STU1278,Female,16.6,79.8,62.1,8.5,Masters,Yes,Yes,Online Courses,48,No,99.7
+STU1279,Female,14.7,76.7,68.3,7.5,Bachelors,No,Yes,Tutoring,68,Yes,96.2
+STU1280,Female,13.6,99.4,78.1,7.4,High School,No,Yes,Self-Study,5,Yes,83.7
+STU1281,Male,9.6,84.4,72.4,9.6,High School,No,Yes,Online Courses,5,No,89.8
+STU1282,Male,11.5,94.4,67.3,6,Bachelors,No,Yes,Group Study,64,Yes,76.2
+STU1283,Male,19.5,64.2,70.5,8,Bachelors,Yes,No,Self-Study,37,No,100
+STU1284,Female,18,85.2,100,6.9,Masters,No,No,Online Courses,14,No,100
+STU1285,Male,9.1,92.7,64.1,7.1,Masters,Yes,Yes,Online Courses,40,Yes,90.8
+STU1286,Male,15.6,83,68,8.8,High School,Yes,No,Group Study,5,Yes,87.7
+STU1287,Female,19.5,94.8,80.8,7.5,Masters,Yes,Yes,Online Courses,30,No,100
+STU1288,Male,5,75.8,81.6,7.5,High School,No,No,Tutoring,36,No,82.4
+STU1289,Female,18.3,98.9,82.8,8.2,,Yes,Yes,Group Study,47,No,100
+STU1290,Male,11,100,74.6,6.3,Masters,No,Yes,Self-Study,12,No,96.4
+STU1291,Male,18.4,77.6,47.9,,Bachelors,No,Yes,Self-Study,32,Yes,92.7
+STU1292,Female,10.4,76.7,89.5,5.4,Masters,No,Yes,Tutoring,13,No,88.1
+STU1293,Male,4.2,99.4,47.8,4.2,,No,Yes,Self-Study,35,No,76.6
+STU1294,Male,5.2,100,69.5,9.5,Bachelors,Yes,Yes,Online Courses,14,Yes,97.2
+STU1295,Female,15.3,75.7,53.7,,Masters,Yes,Yes,Online Courses,23,No,98.8
+STU1296,Female,16.6,,64,6.5,Bachelors,Yes,Yes,Tutoring,12,Yes,89.6
+STU1297,Male,9.6,78.6,69.9,6.4,Bachelors,Yes,Yes,Self-Study,42,No,88.9
+STU1298,Female,18.8,65.9,69.8,7.2,Bachelors,Yes,Yes,Self-Study,45,Yes,87.4
+STU1299,Male,5,71,71.3,7.9,Masters,Yes,Yes,Tutoring,26,No,85.5
